@@ -1,0 +1,8 @@
+<resources>
+  <string name="photo">وێنەیەکی ڤەکە</string><string name="video">ڤیدیۆیان ڤەکە</string>
+  <string name="bright">ڕۆناهی</string><string name="contrast">کۆنتراست</string><string name="sat">تێریا ڕەنگی</string><string name="warm">گەرمی</string>
+  <string name="rotate">بزڤڕینە ٩٠°</string><string name="save">وێنەیا دەستکاری کری پاشکەفت بکە</string><string name="reset">ڕێکخستنەوەی وێنە</string>
+  <string name="clearVideos">ڤیدیۆیێن هەلبژارتی ژێببە</string><string name="adjustmentsReset">ڕێکخستنێن وێنە هاتنە ڕێکخستنەوە</string><string name="noClips">سەرەتا لانیکەم ڤیدیۆیەک هەلبژێرە</string>
+  <string name="start">دەستپێکا بڕینێ %</string><string name="end">دوماهیا بڕینێ %</string><string name="speed">خێرایی %</string><string name="bw">ڕەش و سپی</string>
+  <string name="res">ڕوونییا دەرخستنێ</string><string name="export">ڤیدیۆیێ دەربێخە</string><string name="saved">ل گەلەریێ هاتە پاشکەفتکرن</string><string name="failed">دەرخستن یان پاشکەفتکرن سەرنەکەفت</string><string name="working">دەرخستن دچیت…</string><string name="clips">ڤیدیۆیێن هەلبژارتی</string>
+</resources>
